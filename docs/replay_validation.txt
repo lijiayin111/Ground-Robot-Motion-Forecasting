@@ -1,0 +1,2 @@
+216 completed fits; 9 seeds x 24 records. 144 V54 fits replayed: 141 exact; 3 differences bounded by 3.63797880709171e-12.
+Coverage-level evaluations: 2592. Directional comparisons: 1944.
